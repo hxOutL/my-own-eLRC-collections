@@ -1,0 +1,1 @@
+my-own-eLRC-collections is a lyric collections of mine for personal use, and can be shared with everyone else. It contains eLRC lyrics for karaoke, word-to-word synced lyrics instead of regular lrc file.
